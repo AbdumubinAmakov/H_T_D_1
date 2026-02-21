@@ -1,0 +1,5 @@
+D:\2025-2026\Softclub\KursiCsharp\2-ум МОҲ\Class Task\Week3\C_T_D_2\Infrastructure\obj\Debug\net10.0\Infrastructure.csproj.AssemblyReference.cache
+D:\2025-2026\Softclub\KursiCsharp\2-ум МОҲ\Class Task\Week3\C_T_D_2\Infrastructure\obj\Debug\net10.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\2025-2026\Softclub\KursiCsharp\2-ум МОҲ\Class Task\Week3\C_T_D_2\Infrastructure\obj\Debug\net10.0\Infrastructure.AssemblyInfoInputs.cache
+D:\2025-2026\Softclub\KursiCsharp\2-ум МОҲ\Class Task\Week3\C_T_D_2\Infrastructure\obj\Debug\net10.0\Infrastructure.AssemblyInfo.cs
+D:\2025-2026\Softclub\KursiCsharp\2-ум МОҲ\Class Task\Week3\C_T_D_2\Infrastructure\obj\Debug\net10.0\Infrastructure.csproj.CoreCompileInputs.cache
